@@ -2,7 +2,7 @@
 using namespace std;
 void k()
 {
-    cout << "my first function ";
+    cout << "my first functionnnn ";
 }
 int main()
 {
